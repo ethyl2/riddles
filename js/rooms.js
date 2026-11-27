@@ -42,6 +42,7 @@ const roomImages = [
     'images/art-gallery.png',
     'images/cleaning-closet.png',
     'images/mouse-closet.png',
+    'images/coat-closet.png',
     'images/dressing-room.png',
     'images/puzzle-room.png',
     'images/bar.png',
