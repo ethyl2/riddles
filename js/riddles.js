@@ -1251,7 +1251,7 @@ const riddles = [
   },
   {
     question: "What does a stone become when you put it in water?",
-    answer: ['whetstone']
+    answer: ['whetstone', 'stone soup']
   },
   {
     question: "What type of drum can't be played?",
