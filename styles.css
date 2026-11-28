@@ -17,6 +17,12 @@
   overflow-wrap: anywhere;
 }
 
+@media (min-width: 640px) {
+  .response-area {
+    height: 5rem;
+  }
+}
+
 .neon-text {
   animation: flicker 1.5s infinite alternate;
 }
