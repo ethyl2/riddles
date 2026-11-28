@@ -10,6 +10,13 @@
   }
 }
 
+.response-area {
+  height: 8rem;
+  padding: 1rem;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+}
+
 .neon-text {
   animation: flicker 1.5s infinite alternate;
 }

@@ -134,17 +134,17 @@ riddleAnswerForm.addEventListener('submit', (e) => {
   if (answerIndex !== -1) {
     timer.stop()
     responseEl.classList.remove('text-red-500')
-    responseEl.classList.add('text-black', 'pt-4')
+    responseEl.classList.add('text-black')
     responseEl.textContent = `congratulations, smarty pants! ${currentRiddle.answer[answerIndex]} is correct & you solved it in ${Math.round(timer.getTime() / 1000)} seconds!`
     giveUpButton.classList.add('hidden')
-    riddleAnswerForm.classList.add('hidden')
+    riddleAnswerForm.classList.add('invisible')
     const newPoints = parseInt(pointsEl.textContent) + 1
     pointsEl.textContent = newPoints
     window.localStorage.setItem('points', newPoints)
     playSound('correct')
     newRiddleButton.focus()
   } else {
-    responseEl.classList.remove('text-black', 'pt-4')
+    responseEl.classList.remove('text-black')
     responseEl.classList.add('text-red-500')
     responseEl.textContent = 'sorry, not what I was looking for. try again.'
     playSound('wrong')
@@ -175,8 +175,7 @@ const vowels = ['a', 'e', 'i', 'o', 'u']
 giveUpButton.addEventListener('click', () => {
   giveUpButton.classList.add('hidden')
   playSound('giveup')
-  riddleAnswerForm.classList.add('hidden')
-  responseEl.classList.add('pt-4')
+  riddleAnswerForm.classList.add('invisible')
   responseEl.textContent = `ok, better luck next time...`
   setTimeout(() => {
       responseEl.textContent = `the answer you seek is a${vowels.includes(currentRiddle.answer[0][0].toLowerCase()) ? 'n' : ''} ${currentRiddle.answer[0]}.`
