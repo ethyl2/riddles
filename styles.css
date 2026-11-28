@@ -1,3 +1,15 @@
+.scene-frame {
+  max-width: 650px;
+  width: 100%;
+  aspect-ratio: 640 / 425;
+}
+
+@media (min-width: 1280px) {
+  .scene-frame {
+    max-width: 960px;
+  }
+}
+
 .neon-text {
   animation: flicker 1.5s infinite alternate;
 }
