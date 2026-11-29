@@ -1231,7 +1231,7 @@ const riddles = [
   },
   {
     question: "What are stepped on all day but they don't complain?",
-    answer: ['shoes']
+    answer: ['shoes', 'stairs']
   },
   {
     question: "What has a tongue, and though it cannot walk, it's known to get around?",
