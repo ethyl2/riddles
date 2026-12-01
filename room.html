@@ -190,7 +190,7 @@
         window.addEventListener('load', () => {
             getCurrentYear()
             
-            currentRiddle = getRiddle() 
+            currentRiddle = takeNextRiddle()
             currentRiddleEl.textContent = currentRiddle['question']
         })
 
@@ -217,23 +217,6 @@
             document.title = `${formattedRoomName} | riddles in the dark`
         }
 
-
-        function getRiddle() {
-            // Read the randomized riddle index array from localStorage.
-            let randomizedRiddles = JSON.parse(window.localStorage.getItem("riddles_in_the_dark")) || []
-            if (randomizedRiddles.length === 0) {
-            // This is either the first time we visit this page or we are out of riddles, so we must create a new randomized storage
-            randomizedRiddles = getRandomIndexList()
-            }
-            // Set the current riddle from the first index in the randomized array
-            const currentRiddle = riddles[randomizedRiddles[0]]
-            // Remove the current riddle index
-            randomizedRiddles.splice(0, 1)
-            // Save new array to localStorage for next time
-            window.localStorage.setItem("riddles_in_the_dark", JSON.stringify(randomizedRiddles))
-
-            return currentRiddle
-        }
 
         riddleAnswerForm.addEventListener('submit', handleAnswer)
 
