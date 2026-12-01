@@ -6,18 +6,9 @@ function getCurrentYear() {
 window.addEventListener('load', () => {
   getCurrentYear()
 
-  // Read the randomized riddle index array from localStorage.
-  let randomizedRiddles = JSON.parse(window.localStorage.getItem("riddles_in_the_dark")) || []
-  if (randomizedRiddles.length === 0) {
-    // This is either the first time we visit this page or we are out of riddles, so we must create a new randomized storage
-    randomizedRiddles = getRandomIndexList()
-  }
-  // Set the current riddle from the first index in the randomized array
-  currentRiddle = riddles[randomizedRiddles[0]]
-  // Remove the current riddle index
-  randomizedRiddles.splice(0, 1)
-  // Save new array to localStorage for next time
-  window.localStorage.setItem("riddles_in_the_dark", JSON.stringify(randomizedRiddles))
+  // A shared link (?riddle=<id>) shows that riddle; otherwise take the next one
+  currentRiddle = getRiddleFromUrl() ?? takeNextRiddle()
+  setFacebookShareUrl(urlWithRiddle(currentRiddle.id))
 
   pointsEl.textContent = window.localStorage.getItem('points') ?? 0
   potentialPointsEl.textContent = window.localStorage.getItem('potential_points') ? parseInt(window.localStorage.getItem('potential_points')) + 1 : 1
@@ -167,7 +158,8 @@ newRiddleButton.addEventListener('click', () => {
   playSound('getanother')
   window.localStorage.setItem('potential_points', potentialPointsEl.textContent)
   setTimeout(()=> {
-      window.location.reload()
+      // Drop any ?riddle=<id> so we get a fresh riddle instead of the shared one
+      window.location.href = urlWithRiddle(null)
   }, 500)
 })
 
@@ -243,16 +235,4 @@ function drawDot(mouseX, mouseY) {
   }
   roomCanvas.globalCompositeOperation = "destination-out"
   roomCanvas.drawImage(flashArea, mouseX - 220 * brushScale, mouseY - 220 * brushScale, brushRadius * brushScale, brushRadius * brushScale)
-}
-// Function for creating a list of randomized indexes of riddles
-function getRandomIndexList() {
-  let allRiddles = riddles.map((_, idx) => idx)
-  let n = allRiddles.length
-  let result = []
-  for (let i = 0; i < n; i++) {
-      let randomValue = Math.floor(Math.random() * allRiddles.length) // Pick out a random index from all riddles array
-      result.push(allRiddles[randomValue])
-      allRiddles.splice(randomValue, 1) // Remove the picked index from list to not be used again
-  }
-  return result
 }
