@@ -1802,3 +1802,22 @@ function takeNextRiddle() {
   }
   return riddle
 }
+
+// Returns the riddle named by a ?riddle=<id> link, if there is a valid one
+function getRiddleFromUrl() {
+  const param = new URLSearchParams(window.location.search).get('riddle')
+  const id = Number(param)
+  return param && Number.isInteger(id) ? getRiddleById(id) : undefined
+}
+
+// The current page's URL with ?riddle=<id> set, or removed when id is null
+function urlWithRiddle(id) {
+  const url = new URL(window.location.href)
+  url.hash = ''
+  if (id == null) {
+    url.searchParams.delete('riddle')
+  } else {
+    url.searchParams.set('riddle', id)
+  }
+  return url.toString()
+}
