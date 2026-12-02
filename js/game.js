@@ -22,6 +22,8 @@ window.addEventListener('load', () => {
   sceneFrame.classList.remove('hidden')
   sceneFrame.classList.add('block')
 
+  showClueImage(currentRiddle)
+
   // Play beginning sound (if audio permission is on)
   const beginningSoundIndex = Math.floor(Math.random() * beginningSounds.length)
   setTimeout(()=> {
@@ -96,6 +98,82 @@ const potentialPointsEl = document.getElementById('potential-points')
 // Grab elements needed for displaying riddle and add the riddle's question
 const theRandomVerticalIndex = Math.floor(Math.random() * verticalPositions.length)
 const theRandomHorizontalIndex = Math.floor(Math.random() * horizontalPositions.length)
+
+// Optional clue image: hidden under the mask like the riddle text, at a random
+// spot that doesn't cover the question
+const clueImageEl = document.getElementById('clue-image')
+const CLUE_IMAGE_WIDTH_PERCENT = 15 // of the scene's width
+const CLUE_IMAGE_GAP_PX = 8 // minimum space between the image and the question
+const CLUE_IMAGE_MAX_TRIES = 50
+
+function showClueImage(riddle) {
+  if (!riddle.clueImage) return
+  clueImageEl.onload = () => {
+    clueImageEl.style.width = `${CLUE_IMAGE_WIDTH_PERCENT}%`
+    clueImageEl.classList.remove('hidden')
+    placeClueImage()
+    // Text wraps differently at other widths, so move the image if it now overlaps
+    window.addEventListener('resize', () => {
+      if (clueImageOverlapsQuestion()) placeClueImage()
+    })
+  }
+  clueImageEl.src = riddle.clueImage
+}
+
+function placeClueImage() {
+  const sceneRect = scene.getBoundingClientRect()
+  const imgWidth = sceneRect.width * CLUE_IMAGE_WIDTH_PERCENT / 100
+  const imgHeight = imgWidth * clueImageEl.naturalHeight / clueImageEl.naturalWidth
+  const maxLeft = Math.max(0, sceneRect.width - imgWidth)
+  const maxTop = Math.max(0, sceneRect.height - imgHeight)
+
+  let best = null
+  for (let i = 0; i < CLUE_IMAGE_MAX_TRIES; i++) {
+    const left = Math.random() * maxLeft
+    const top = Math.random() * maxTop
+    const overlap = overlapArea(
+      { left, top, right: left + imgWidth, bottom: top + imgHeight },
+      questionRectInScene()
+    )
+    if (!best || overlap < best.overlap) best = { left, top, overlap }
+    if (overlap === 0) break
+  }
+
+  // Store as percentages so the image scales with the scene
+  clueImageEl.style.left = `${best.left / sceneRect.width * 100}%`
+  clueImageEl.style.top = `${best.top / sceneRect.height * 100}%`
+}
+
+function questionRectInScene() {
+  const sceneRect = scene.getBoundingClientRect()
+  const qRect = questionEl.getBoundingClientRect()
+  return {
+    left: qRect.left - sceneRect.left - CLUE_IMAGE_GAP_PX,
+    top: qRect.top - sceneRect.top - CLUE_IMAGE_GAP_PX,
+    right: qRect.right - sceneRect.left + CLUE_IMAGE_GAP_PX,
+    bottom: qRect.bottom - sceneRect.top + CLUE_IMAGE_GAP_PX,
+  }
+}
+
+function clueImageOverlapsQuestion() {
+  const sceneRect = scene.getBoundingClientRect()
+  const imgRect = clueImageEl.getBoundingClientRect()
+  return overlapArea(
+    {
+      left: imgRect.left - sceneRect.left,
+      top: imgRect.top - sceneRect.top,
+      right: imgRect.right - sceneRect.left,
+      bottom: imgRect.bottom - sceneRect.top,
+    },
+    questionRectInScene()
+  ) > 0
+}
+
+function overlapArea(a, b) {
+  const width = Math.min(a.right, b.right) - Math.max(a.left, b.left)
+  const height = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top)
+  return width > 0 && height > 0 ? width * height : 0
+}
 
 const submitButton = document.getElementById('submit')
 const newRiddleButton = document.getElementById('new-riddle')
