@@ -962,12 +962,14 @@ const riddles = [
     {
       id: 192,
       question: "What gets picked at, has a small head and a long neck?",
-      answer: ['guitar', 'banjo']
+      answer: ['guitar', 'banjo'],
+      clueImage: 'images/clue-images/guitar.png'
     },
   {
       id: 193,
       question: "What grows up at the same time it grows down?",
-      answer: ['goose', 'gosling', 'duck', 'duckling', 'bird', 'dinosaur']
+      answer: ['goose', 'gosling', 'duck', 'duckling', 'bird', 'dinosaur'],
+      clueImage: 'images/clue-images/ducks.png'
   },
   {
       id: 194,
@@ -1182,7 +1184,8 @@ const riddles = [
     {
       id: 236,
       question: "What is a skeleton's favorite musical instrument?",
-      answer: ['trombone']
+      answer: ['trombone'],
+      clueImage: 'images/clue-images/trombone.png'
     },
     {
       id: 237,
@@ -1257,7 +1260,8 @@ const riddles = [
   {
       id: 251,
       question: "What do you serve but you can't eat?",
-      answer: ['tennis ball', 'ball', 'volleyball', 'birdie']
+      answer: ['tennis ball', 'ball', 'volleyball', 'birdie', 'shuttlecock'],
+      clueImage: 'images/clue-images/tennis-ball.png'
   },
   {
     id: 252,
@@ -1297,7 +1301,8 @@ const riddles = [
   {
       id: 259,
       question: "What is cheese that doesn't belong to you?",
-      answer: ['nacho cheese']
+      answer: ['nacho cheese'],
+      clueImage: 'images/clue-images/nachos.png'
   },
   {
       id: 260,
@@ -1312,7 +1317,8 @@ const riddles = [
   {
       id: 262,
       question: "What kind of tree fits in your hand?",
-      answer: ['palm tree', 'palm']
+      answer: ['palm tree', 'palm'],
+      clueImage: 'images/clue-images/palm-tree.png'
   },
   {
       id: 263,
@@ -1322,7 +1328,8 @@ const riddles = [
   {
       id: 264,
       question: "What do you use as bait to catch a school of fish?",
-      answer: ['bookworm']
+      answer: ['bookworm'],
+      clueImage: 'images/clue-images/bookworm.png'
   },
   {
       id: 265,
@@ -1357,7 +1364,8 @@ const riddles = [
   {
       id: 271,
       question: "What type of key opens a banana?",
-      answer: ['monkey']
+      answer: ['monkey'],
+      clueImage: 'images/clue-images/monkey.png'
   },
   {
       id: 272,
@@ -1423,7 +1431,8 @@ const riddles = [
   {
     id: 284,
     question: "What do you call a musical pickle?",
-    answer: ['piccolo']
+    answer: ['piccolo'],
+    clueImage: 'images/clue-images/piccolo.png'
   },
   {
     id: 285,
