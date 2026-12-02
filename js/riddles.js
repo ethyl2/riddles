@@ -1407,7 +1407,8 @@ const riddles = [
   {
     id: 281,
     question: "What is a wrapped but is not a gift?",
-    answer: ['mummy']
+    answer: ['mummy'],
+    clueImage: 'images/clue-images/mummy.png'
   },
   {
     id: 282,
