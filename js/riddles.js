@@ -999,7 +999,8 @@ const riddles = [
   {
       id: 199,
       question: "What loses its head in the morning but gets it back at night?",
-      answer: ['pillow']
+      answer: ['pillow'],
+      clueImage: 'images/clue-images/pillow.png'
   },
   {
       id: 200,
@@ -1024,12 +1025,14 @@ const riddles = [
   {
       id: 204,
       question: "What 3-letter seed sounds the same if you take away two letters?",
-      answer: ['pea']
+      answer: ['pea'],
+      clueImage: 'images/clue-images/peas.png'
   },
   {
       id: 205,
       question: "What is lighter than air but can't be successfully lifted by a hundred people?",
-      answer: ['bubble']
+      answer: ['bubble'],
+      clueImage: 'images/clue-images/bubbles.png'
   },
   {
       id: 206,
@@ -1039,12 +1042,14 @@ const riddles = [
   {
       id: 207,
       question: "What can run while standing still?",
-      answer: ['hourglass', 'timer']
+      answer: ['hourglass', 'timer'],
+      clueImage: 'images/clue-images/hourglass.png'
   },
   {
       id: 208,
       question: "What non-living thing has fangs and like to bite?",
-      answer: ['stapler']
+      answer: ['stapler'],
+      clueImage: 'images/clue-images/stapler.png'
   },
   {
       id: 209,
@@ -1054,7 +1059,8 @@ const riddles = [
   {
       id: 210,
       question: "What kind of key doesn't open doors but might fill your stomach?",
-      answer: ['turkey']
+      answer: ['turkey'],
+      clueImage: 'images/clue-images/turkey.png'
   },
   {
       id: 211,
@@ -1074,7 +1080,8 @@ const riddles = [
   {
       id: 214,
       question: "What shrinks each time it takes a bath?",
-      answer: ['soap', 'bar of soap']
+      answer: ['soap', 'bar of soap'],
+      clueImage: 'images/clue-images/soap.png'
   },
   {
     id: 215,
@@ -1094,7 +1101,8 @@ const riddles = [
   {
       id: 218,
       question: "What is born in the ocean but disappears when it falls back into water?",
-      answer: ['salt']
+      answer: ['salt'],
+      clueImage: 'images/clue-images/salt.png'
   },
   {
       id: 219,
@@ -1134,7 +1142,8 @@ const riddles = [
   {
       id: 226,
       question: "What causes damage yet is used by small children?",
-      answer: ['scissors']
+      answer: ['scissors'],
+      clueImage: 'images/clue-images/scissors.png'
   },
   {
       id: 227,
@@ -1144,12 +1153,14 @@ const riddles = [
   {
       id: 228,
       question: "What item is called a pair when you only have one?",
-      answer: ['scissors', 'pear', 'pants', 'trousers', 'tights']
+      answer: ['scissors', 'pear', 'pants', 'trousers', 'tights'],
+      clueImage: 'images/clue-images/scissors.png'
   },
     {
         id: 229,
         question: "Poke your fingers in my eyes and I will open wide my jaws. What am I?",
-        answer: ['scissors']
+        answer: ['scissors'],
+        clueImage: 'images/clue-images/scissors.png'
     },
   {
       id: 230,
