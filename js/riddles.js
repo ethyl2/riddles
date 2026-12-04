@@ -6,7 +6,8 @@ const riddles = [
     {
         id: 1,
         question: "What begins with T, ends with T, and has T in it?",
-        answer: ["teapot"]
+        answer: ["teapot"],
+        clueImage: 'images/clue-images/teapot.png'
     },
   {
       id: 2,
@@ -21,7 +22,8 @@ const riddles = [
   {
       id: 4,
       question: "What word starts with 'e' and ends with 'e', but usually has only one letter in it?",
-      answer: ['envelope']
+      answer: ['envelope'],
+      clueImage: 'images/clue-images/envelope.png'
   },
   {
       id: 5,
@@ -31,17 +33,20 @@ const riddles = [
   {
       id: 6,
       question: "What gets wet when drying?",
-      answer: ['towel']
+      answer: ['towel'],
+      clueImage: 'images/clue-images/towel.png'
   },
   {
       id: 7,
       question: "What's black when it's clean but white when it's dirty?",
-      answer: ['chalkboard', 'blackboard']
+      answer: ['chalkboard', 'blackboard'],
+      clueImage: 'images/clue-images/chalkboard.png'
   },
   {
       id: 8,
       question: "Where does today come before yesterday?",
-      answer: ['dictionary']
+      answer: ['dictionary'],
+      clueImage: 'images/clue-images/dictionary.png'
   },
   {
       id: 9,
@@ -66,37 +71,44 @@ const riddles = [
   {
       id: 13,
       question: "What has one eye but can't see?",
-      answer: ['needle', 'storm']
+      answer: ['needle', 'storm'],
+      clueImage: 'images/clue-images/needle.png'
   },
   {
-    id: 14,
-    question: "What two things are moving left to right, right now?",
-    answer: ['eyes', 'my eyes']
+      id: 14,
+      question: "What two things are moving left to right, right now?",
+      answer: ['eyes', 'my eyes'],
+      clueImage: 'images/clue-images/eyes.png'
   },
   {
       id: 15,
       question: "What has many teeth but can't bite?",
-      answer: ['comb']
+      answer: ['comb'],
+      clueImage: 'images/clue-images/comb.png'
   },
   {
       id: 16,
       question: "What has many teeth but no mouth?",
-      answer: ['comb', 'saw']
+      answer: ['comb', 'saw'],
+      clueImage: 'images/clue-images/comb.png'
   },
   {
       id: 17,
       question: "What doesn't get very sticky even though it's always used with paste?",
-      answer: ['toothbrush']
+      answer: ['toothbrush'],
+      clueImage: 'images/clue-images/toothbrush.png'
   },
     {
         id: 18,
         question: "What has words but never speaks?",
-        answer: ['book']
+        answer: ['book'],
+        clueImage: 'images/clue-images/book.png'
     },
     {
       id: 19,
       question: "What has a spine but not a face?",
-      answer: ['book']
+      answer: ['book'],
+      clueImage: 'images/clue-images/book.png'
     },
     {
         id: 20,
@@ -106,7 +118,8 @@ const riddles = [
   {
       id: 21,
       question: "What has a head and a tail but no body?",
-      answer: ['coin', 'nickel', 'dime', 'quarter', 'penny']
+      answer: ['coin', 'nickel', 'dime', 'quarter', 'penny'],
+      clueImage: 'images/clue-images/money-jar.png'
   },
   {
       id: 22,
@@ -131,7 +144,8 @@ const riddles = [
   {
       id: 26,
       question: "What can go up a chimney down, but can't go down a chimney up?",
-      answer: ['umbrella']
+      answer: ['umbrella'],
+      clueImage: 'images/clue-images/umbrella.png'
   },
   {
       id: 27,
@@ -156,17 +170,20 @@ const riddles = [
   {
       id: 31,
       question: "What has a neck but no head?",
-      answer: ['bottle']
+      answer: ['bottle'],
+      clueImage: 'images/clue-images/bottle.png'
   },
   {
       id: 32,
       question: "What has to be broken before you can use it?",
-      answer: ['egg']
+      answer: ['egg'],
+      clueImage: 'images/clue-images/eggs.png'
   },
   {
       id: 33,
       question: "What kind of room has no windows or doors?",
-      answer: ['mushroom']
+      answer: ['mushroom'],
+      clueImage: 'images/clue-images/mushrooms.png'
   },
   {
       id: 34,
@@ -217,7 +234,8 @@ const riddles = [
   {
       id: 43,
       question: "What has lots of holes but still can hold water?",
-      answer: ['sponge']
+      answer: ['sponge'],
+      clueImage: 'images/clue-images/sponge.png'
   },
   {
       id: 44,
@@ -227,17 +245,20 @@ const riddles = [
   {
       id: 45,
       question: "What gets filled with water but is not a bathtub or a shower?",
-      answer: ['vase', 'bucket']
+      answer: ['vase', 'bucket'],
+      clueImage: 'images/clue-images/vase.png'
   },
   {
       id: 46,
       question: "What is something with a plug that doesn't use electricity?",
-      answer: ['sink']
+      answer: ['sink'],
+      clueImage: 'images/clue-images/sink.png'
   },
   {
       id: 47,
       question: "What's filled with keys but can't open a lock?",
-      answer: ['piano', 'keyboard']
+      answer: ['piano', 'keyboard'],
+      clueImage: 'images/clue-images/piano.png'
   },
   {
       id: 48,
@@ -802,7 +823,8 @@ const riddles = [
   {
       id: 160,
       question: "Where does Friday come before Thursday?",
-      answer: ['dictionary']
+      answer: ['dictionary'],
+      clueImage: 'images/clue-images/dictionary.png'
   },
   {
       id: 161,
@@ -952,12 +974,14 @@ const riddles = [
   {
       id: 190,
       question: "What has 88 teeth but never brushes them?",
-      answer: ['piano']
+      answer: ['piano'],
+      clueImage: 'images/clue-images/piano.png'
   },
     {
       id: 191,
       question: "What has lots of hammers but no nails?",
-      answer: ['piano']
+      answer: ['piano'],
+      clueImage: 'images/clue-images/piano.png'
     },
     {
       id: 192,
@@ -1190,7 +1214,8 @@ const riddles = [
   {
       id: 235,
       question: "What is a body with a leg, an arm, and a head, but looks naked and bare?",
-      answer: ['skeleton']
+      answer: ['skeleton'],
+      clueImage: 'images/clue-images/skeleton.png'
   },
     {
       id: 236,
@@ -1473,7 +1498,8 @@ const riddles = [
   {
       id: 290,
       question: "What does a shark eat with peanut butter?",
-      answer: ['jellyfish']
+      answer: ['jellyfish'],
+      clueImage: 'images/clue-images/jellyfish.png'
   },
   {
       id: 291,
@@ -1758,6 +1784,13 @@ const riddles = [
       answer: ['party hat', 'hat'],
       article: 'a',
       categories: ['birthday']
+  },
+  {
+      id: 343,
+      question: "What has no legs yet leaves a trail, has no arms yet can squeeze?",
+      answer: ['snake'],
+      article: 'a',
+      clueImage: 'images/clue-images/snake.png',
   },
 ]
 
