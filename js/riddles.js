@@ -333,7 +333,8 @@ const riddles = [
   {
       id: 62,
       question: "What kind of cup can't hold water?",
-      answer: ['hiccup', 'jock strap', 'cupcake']
+      answer: ['hiccup', 'jock strap', 'cupcake'],
+      clueImage: 'images/clue-images/cupcake.png'
   },
   {
       id: 63,
@@ -343,12 +344,14 @@ const riddles = [
   {
       id: 64,
       question: "What can be cut and usually grows back, but may disappear forever when you least expect it?",
-      answer: ['hair']
+      answer: ['hair'],
+      clueImage: 'images/clue-images/wig.png'
   },
   {
       id: 65,
       question: "What can fill up a room but takes up no space?",
-      answer: ['light', 'sound', 'noise', 'air', 'smoke', 'dust', 'fog', 'steam']
+      answer: ['light', 'sound', 'noise', 'air', 'smoke', 'dust', 'fog', 'steam'],
+      clueImage: 'images/clue-images/smoke.png'
   },
   {
       id: 66,
@@ -523,7 +526,8 @@ const riddles = [
   {
       id: 100,
       question: "What flies when it's born, lies when it's alive, and runs when it's dead?",
-      answer: ['snowflake', 'snow']
+      answer: ['snowflake', 'snow'],
+      clueImage: 'images/clue-images/snowflake.png'
   },
   {
       id: 101,
@@ -924,7 +928,8 @@ const riddles = [
   {
       id: 180,
       question: "Take one out and scratch my head I am now black but once was red. What am I?",
-      answer: ['match']
+      answer: ['match'],
+      clueImage: 'images/clue-images/matches.png'
   },
     {
       id: 181,
@@ -949,12 +954,14 @@ const riddles = [
   {
       id: 185,
       question: "I have many faces, expressions, and emotions, and I am usually right at your fingertips. What am I?",
-      answer: ['emojis']
+      answer: ['emojis', 'emoji'],
+      clueImage: 'images/clue-images/emoji.png'
   },
   {
       id: 186,
       question: "What is full of holes but can be as strong as steel?",
-      answer: ['chain']
+      answer: ['chain'],
+      clueImage: 'images/clue-images/chain.png'
   },
   {
       id: 187,
@@ -969,7 +976,8 @@ const riddles = [
   {
       id: 189,
       question: "What falls but never breaks?",
-      answer: ['night', 'rain', 'snow']
+      answer: ['night', 'rain', 'snow'],
+      clueImage: 'images/clue-images/snowflakes.png'
   },
   {
       id: 190,
@@ -1003,7 +1011,8 @@ const riddles = [
   {
       id: 195,
       question: "What has a ring but no finger?",
-      answer: ['telephone', 'phone', 'doorbell', 'Saturn', 'bell', 'circus', 'key ring', 'ring tone', 'tree']
+      answer: ['telephone', 'phone', 'doorbell', 'Saturn', 'bell', 'circus', 'key ring', 'ring tone', 'tree'],
+      clueImage: 'images/clue-images/telephone.png'
   },
   {
       id: 196,
@@ -1322,7 +1331,8 @@ const riddles = [
   {
     id: 256,
     question: "What has no feet, hands, or wings, yet climbs to the sky?",
-    answer: ['smoke']
+    answer: ['smoke'],
+    clueImage: 'images/clue-images/smoke.png'
   },
   {
       id: 257,
@@ -1348,7 +1358,8 @@ const riddles = [
   {
       id: 261,
       question: "How do you put an astronaut baby to sleep?",
-      answer: ['rocket']
+      answer: ['rocket'],
+      clueImage: 'images/clue-images/rocket.png'
   },
   {
       id: 262,
@@ -1411,7 +1422,8 @@ const riddles = [
   {
       id: 273,
       question: "What do snowmen eat for breakfast?",
-      answer: ['snowflakes', 'frosted flakes']
+      answer: ['snowflakes', 'frosted flakes'],
+      clueImage: 'images/clue-images/snowflakes.png'
   },
   {
     id: 274,
@@ -1426,7 +1438,8 @@ const riddles = [
   {
     id: 276,
     question: "What is a vampire's favorite thing to draw in art class?",
-    answer: ['blood']
+    answer: ['blood'],
+    clueImage: 'images/clue-images/blood.png'
   },
   {
     id: 277,
@@ -1519,27 +1532,32 @@ const riddles = [
   {
     id: 294,
     question: "You go at red and stop at green. What am I?",
-    answer: ['watermelon']
+    answer: ['watermelon'],
+    clueImage: 'images/clue-images/watermelon.png'
   },
   {
     id: 295,
     question: "What is higher without a head?",
-    answer: ['pillow']
+    answer: ['pillow'],
+    clueImage: 'images/clue-images/pillow.png'
   },
   {
     id: 296,
     question: "What is easy to lift but hard to throw?",
-    answer: ['feather', 'paper', 'leaf']
+    answer: ['feather', 'paper', 'leaf'],
+    clueImage: 'images/clue-images/feathers.png'
   },
   {
     id: 297,
     question: "What doesn't get put on a bed even though it is a sheet?",
-    answer: ['paper']
+    answer: ['paper'],
+    clueImage: 'images/clue-images/paper.png'
   },
   {
     id: 298,
     question: "What is a sheet but has no bed, and can cut you but not bite?",
-    answer: ['paper']
+    answer: ['paper'],
+    clueImage: 'images/clue-images/paper.png'
   },
   {
     id: 299,
@@ -1549,12 +1567,14 @@ const riddles = [
   {
       id: 300,
       question: "What never stays full for long, has a dark side, and is rarely visited?",
-      answer: ['moon']
+      answer: ['moon'],
+      clueImage: 'images/clue-images/moon.png'
   },
   {
       id: 301,
       question: "What can be full without eating, have a quarter without money, and be new without being born?",
-      answer: ['moon']
+      answer: ['moon'],
+      clueImage: 'images/clue-images/moon.png'
   },
   {
       id: 302,
@@ -1574,7 +1594,8 @@ const riddles = [
   {
     id: 305,
     question: "What do you answer, though it doesn't ask you questions?",
-    answer: ['telephone', 'phone']
+    answer: ['telephone', 'phone'],
+    clueImage: 'images/clue-images/telephone.png'
   },
   {
     id: 306,
@@ -1584,17 +1605,20 @@ const riddles = [
   {
     id: 307,
     question: "What is full during the day but empty at night?",
-    answer: ['shoes', 'shoe']
+    answer: ['shoes', 'shoe'],
+    clueImage: 'images/clue-images/shoes.png'
   },
   {
     id: 308,
     question: "What are stepped on all day but they don't complain?",
-    answer: ['shoes', 'stairs', 'floor', 'carpet', 'mat']
+    answer: ['shoes', 'stairs', 'floor', 'carpet', 'mat'],
+    clueImage: 'images/clue-images/shoes.png'
   },
   {
     id: 309,
     question: "What has a tongue, and though it cannot walk, it's known to get around?",
-    answer: ['shoe']
+    answer: ['shoe'],
+    clueImage: 'images/clue-images/shoes.png'
   },
   {
     id: 310,
@@ -1614,7 +1638,8 @@ const riddles = [
   {
     id: 313,
     question: "What does a stone become when you put it in water?",
-    answer: ['whetstone', 'stone soup']
+    answer: ['whetstone', 'stone soup'],
+    clueImage: 'images/clue-images/whetstone.png'
   },
   {
     id: 314,
@@ -1664,12 +1689,14 @@ const riddles = [
   {
     id: 323,
     question: "What animal is bad to play games with?",
-    answer: ['cheetah']
+    answer: ['cheetah'],
+    clueImage: 'images/clue-images/cheetah.png'
   },
   {
     id: 324,
     question: "What might you step in when it rains cats & dogs?",
-    answer: ['poodle', 'puddle']
+    answer: ['poodle', 'puddle'],
+    clueImage: 'images/clue-images/poodle.png'
   },
   {
     id: 325,
@@ -1684,7 +1711,8 @@ const riddles = [
   {
     id: 327,
     question: "I touch the earth and I touch the sky, but if I touch you, you might die. What am I?",
-    answer: ['lightning']
+    answer: ['lightning'],
+    clueImage: 'images/clue-images/lightning.png'
   },
   {
     id: 328,
@@ -1698,7 +1726,8 @@ const riddles = [
     question: "I have layers but I'm not clothing. I have frosting but I'm not cold. I may have candles but I'm not a lantern. What am I?",
     answer: ['birthday cake', 'cake'],
         article: 'a',
-    categories: ['birthday']
+    categories: ['birthday'],
+    clueImage: 'images/clue-images/cake.png'
   },
   {
     id: 330,
@@ -1729,7 +1758,8 @@ const riddles = [
       question: "What's tall when it's young and short when it's old?",
       answer: ['candle'],
       article: 'a',
-      categories: ['birthday']
+      categories: ['birthday'],
+      clueImage: 'images/clue-images/candles.png'
   },
   {
       id: 335,
@@ -1742,7 +1772,8 @@ const riddles = [
       question: "What has a bow but no arrow?",
       answer: ['present', 'gift'],
       article: 'a',
-      categories: ['birthday']
+      categories: ['birthday'],
+      clueImage: 'images/clue-images/presents.png'
   },
   {
       id: 337,
@@ -1762,14 +1793,16 @@ const riddles = [
       question: "You cut me at a party, but nobody calls the police. What am I?",
       answer: ['cake', 'birthday cake'],
       article: 'a',
-      categories: ['birthday']
+      categories: ['birthday'],
+      clueImage: 'images/clue-images/cake.png'
   },
   {
       id: 340,
       question: "I start as a batter, rise to the occasion, and end up in pieces. What am I?",
       answer: ['cake', 'birthday cake'],
       article: 'a',
-      categories: ['birthday']
+      categories: ['birthday'],
+      clueImage: 'images/clue-images/cake.png'
   },
   {
       id: 341,
@@ -1791,6 +1824,34 @@ const riddles = [
       answer: ['snake'],
       article: 'a',
       clueImage: 'images/clue-images/snake.png',
+  },
+  {
+      id: 344,
+      question: "I have a wrapper but no present inside. What am I?",
+      answer: ['cupcake', 'candy', 'gum', 'chocolate'],
+      clueImage: 'images/clue-images/cupcake.png',
+      article: 'a',
+  },
+  {
+      id: 345,
+      question: "I stand outside all winter but never come inside. What am I?",
+      answer: ['snowman'],
+      clueImage: 'images/clue-images/snowman.png',
+      article: 'a',
+  },
+  {
+      id: 346,
+      question: "I'm born from a roll and die in a drip. What am I?",
+      answer: ['snowman', 'toothpaste'],
+      clueImage: 'images/clue-images/snowman.png',
+      article: 'a',
+  },
+   {
+      id: 347,
+      question: "I can give you bangs without a pair of scissors. What am I?",
+      answer: ['wig'],
+      clueImage: 'images/clue-images/wig.png',
+      article: 'a',
   },
 ]
 
