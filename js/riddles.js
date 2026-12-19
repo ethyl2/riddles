@@ -1475,7 +1475,8 @@ const riddles = [
   {
     id: 283,
     question: "What's the most musical part of a fish'?",
-    answer: ['scales', 'scale']
+    answer: ['scales', 'scale'],
+    clueImage: 'images/clue-images/scale.png'
   },
   {
     id: 284,
@@ -1506,7 +1507,8 @@ const riddles = [
   {
       id: 289,
       question: "What do nuts say when they sneeze?",
-      answer: ['cashew']
+      answer: ['cashew'],
+      clueImage: 'images/clue-images/cashew.png'
   },
   {
       id: 290,
@@ -1589,7 +1591,7 @@ const riddles = [
   {
     id: 304,
     question: "What color is the wind?",
-    answer: ['blew']
+    answer: ['blew', 'blue']
   },
   {
     id: 305,
@@ -1623,7 +1625,7 @@ const riddles = [
   {
     id: 310,
     question: "What might Sir Lancelot wear to bed?",
-    answer: ['knight gown', 'knightgown']
+    answer: ['knight gown', 'knightgown', 'nightgown', 'night gown']
   },
   {
     id: 311,
