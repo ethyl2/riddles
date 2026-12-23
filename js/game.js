@@ -185,7 +185,7 @@ riddleAnswerForm.addEventListener('submit', (e) => {
   e.preventDefault()
 
   // removes "a " or "an " if present at the start of a user's answer
-  const userAnswer = answerInput.value.trim().toLowerCase();
+  let userAnswer = answerInput.value.trim().toLowerCase();
   if (userAnswer.length > 1) {
     const aCheck = userAnswer.slice(0, 2)
     if (aCheck === "a ") {
@@ -210,6 +210,8 @@ riddleAnswerForm.addEventListener('submit', (e) => {
     const newPoints = parseInt(pointsEl.textContent) + 1
     pointsEl.textContent = newPoints
     window.localStorage.setItem('points', newPoints)
+    // Solving a riddle is the only way to move on to a new room (defined in getRooms.js)
+    advanceToNextRoom()
     playSound('correct')
     newRiddleButton.focus()
   } else {
@@ -274,7 +276,7 @@ room.addEventListener("touchmove", function (e) {
   e.preventDefault();
   const touch = e.targetTouches[0]
   if (touch) {
-    const brushPos = getBrushPos(touch.pageX, touch.pageY)
+    const brushPos = getBrushPos(touch.clientX, touch.clientY)
     drawDot(brushPos.x, brushPos.y)
   }
 }, false);
@@ -299,7 +301,8 @@ function getBrushPos(xRef, yRef) {
 
 function drawDot(mouseX, mouseY) {
   const brushScale = Math.min(1, 650 / room.getBoundingClientRect().width)
-  // Flashlight mode
+  let brushX, brushY
+  // Flashlight mode: the beam shines up and to the left of the flashlight cursor
   if (!modeCheckboxEl.checked) {
     brushRadius = 300
     roomCanvas.globalCompositeOperation = "source-over";
@@ -307,10 +310,14 @@ function drawDot(mouseX, mouseY) {
     roomCanvas.font = '16px Arial'
     roomCanvas.fillStyle = 'yellow'
     roomCanvas.fillText('look around for the riddle', 10, 50)
-  // Wipe mode
+    brushX = mouseX - 220 * brushScale
+    brushY = mouseY - 220 * brushScale
+  // Wipe mode: center the brush on the pointer so every edge can be reached
   } else {
     brushRadius = 200
+    brushX = mouseX - (brushRadius * brushScale) / 2
+    brushY = mouseY - (brushRadius * brushScale) / 2
   }
   roomCanvas.globalCompositeOperation = "destination-out"
-  roomCanvas.drawImage(flashArea, mouseX - 220 * brushScale, mouseY - 220 * brushScale, brushRadius * brushScale, brushRadius * brushScale)
+  roomCanvas.drawImage(flashArea, brushX, brushY, brushRadius * brushScale, brushRadius * brushScale)
 }
