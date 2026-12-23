@@ -188,7 +188,8 @@ const riddles = [
   {
       id: 34,
       question: "What is the richest nut?",
-      answer: ['cashew']
+      answer: ['cashew'],
+      clueImage: 'images/clue-images/cashew.png'
   },
   {
       id: 35,
@@ -411,12 +412,14 @@ const riddles = [
   {
       id: 77,
       question: 'What gets more rings as it gets older?',
-      answer: ['tree', 'tree trunk']
+      answer: ['tree', 'tree trunk'],
+      clueImage: 'images/clue-images/tree.png'
   },
   {
       id: 78,
       question: 'What has a bark but no bite, and is rarely still but never wanders?',
-      answer: ['tree']
+      answer: ['tree'],
+      clueImage: 'images/clue-images/tree.png'
   },
   {
     id: 79,
@@ -456,7 +459,8 @@ const riddles = [
   {
       id: 86,
       question: "What only lies down once -- when it dies?",
-      answer: ['tree']
+      answer: ['tree'],
+      clueImage: 'images/clue-images/tree.png'
   },
   {
       id: 87,
@@ -506,7 +510,8 @@ const riddles = [
   {
       id: 96,
       question: "What has many needles but can't stitch?",
-      answer: ['pine', 'conifer', 'pine tree', 'porcupine']
+      answer: ['pine', 'conifer', 'pine tree', 'porcupine'],
+      clueImage: 'images/clue-images/pine.png'
   },
   {
       id: 97,
@@ -542,12 +547,14 @@ const riddles = [
   {
       id: 103,
       question: "What grows when it eats but dies when it drinks?",
-      answer: ['fire']
+      answer: ['fire'],
+      clueImage: 'images/clue-images/fire.png'
   },
   {
     id: 104,
     question: "I am always hungry; I must always be fed. The finger I touch, will soon turn red. What am I?",
-    answer: ['fire']
+    answer: ['fire'],
+    clueImage: 'images/clue-images/fire.png'
   },
   {
     id: 105,
@@ -567,7 +574,8 @@ const riddles = [
   {
     id: 108,
     question: "What has is bigger when new and grows smaller with use?",
-    answer: ['pencil', 'eraser', 'sucker', 'lollipop', 'soap', 'popsicle', 'ice cube']
+    answer: ['pencil', 'eraser', 'sucker', 'lollipop', 'soap', 'popsicle', 'ice cube'],
+    clueImage: 'images/clue-images/ice.png'
   },
   {
       id: 109,
@@ -592,7 +600,8 @@ const riddles = [
   {
       id: 113,
       question: "What can you give a bald man that he will never part with?",
-      answer: ['comb']
+      answer: ['comb'],
+      clueImage: 'images/clue-images/comb.png'
   },
   {
       id: 114,
@@ -642,7 +651,8 @@ const riddles = [
   {
       id: 123,
       question: "What can't be burned in a fire or drowned in water?",
-      answer: ['ice']
+      answer: ['ice'],
+      clueImage: 'images/clue-images/ice.png'
   },
   {
       id: 124,
@@ -701,7 +711,7 @@ const riddles = [
   },
   {
       id: 135,
-      question: "What’s starts out black, turns red when used, and white when you’re all through with it?",
+      question: "What's starts out black, turns red when used, and white when you're all through with it?",
       answer: ['charcoal', 'coal']
   },
   {
@@ -833,7 +843,8 @@ const riddles = [
   {
       id: 161,
       question: "What goes up when water comes down?",
-      answer: ['umbrella']
+      answer: ['umbrella'],
+      clueImage: 'images/clue-images/umbrella.png'
   },
   {
       id: 162,
@@ -848,12 +859,14 @@ const riddles = [
   {
       id: 164,
       question: "What has 13 hearts but no other organs?",
-      answer: ['deck of cards', 'deck', 'pack of cards', 'cards']
+      answer: ['deck of cards', 'deck', 'pack of cards', 'cards'],
+      clueImage: 'images/clue-images/deck-of-cards.png'
   },
   {
       id: 165,
       question: "What might have feathers but never any wings?",
-      answer: ['pillow']
+      answer: ['pillow', 'quill', 'quill pen'],
+      clueImage: 'images/clue-images/pillow.png'
   },
   {
     id: 166,
@@ -1129,7 +1142,8 @@ const riddles = [
   {
       id: 217,
       question: "What takes off its clothes when you put on your clothes?",
-      answer: ['hanger']
+      answer: ['hanger'],
+      clueImage: 'images/clue-images/hanger.png'
   },
   {
       id: 218,
@@ -1155,22 +1169,26 @@ const riddles = [
   {
       id: 222,
       question: "What can turn everything around but can't move?",
-      answer: ['mirror']
+      answer: ['mirror'],
+      clueImage: 'images/clue-images/mirror.png'
   },
   {
       id: 223,
       question: "What is used to see what's right there?",
-      answer: ['mirror']
+      answer: ['mirror'],
+      clueImage: 'images/clue-images/mirror.png'
   },
   {
     id: 224,
     question: "What makes two people out of one?",
-    answer: ['mirror']
+    answer: ['mirror'],
+    clueImage: 'images/clue-images/mirror.png'
   },
   {
     id: 225,
     question: "What is somebody if you look in its face, but is nobody if you look at its back?",
-    answer: ['mirror']
+    answer: ['mirror'],
+    clueImage: 'images/clue-images/mirror.png'
   },
   {
       id: 226,
@@ -1635,7 +1653,8 @@ const riddles = [
   {
     id: 312,
     question: "What belongs to you but is used more by others?",
-    answer: ['name']
+    answer: ['name'],
+    clueImage: 'images/clue-images/name-tag.png'
   },
   {
     id: 313,
@@ -1703,12 +1722,14 @@ const riddles = [
   {
     id: 325,
     question: "What is a cat's favorite color?",
-    answer: ['purrple', 'purr-ple', 'purple']
+    answer: ['purrple', 'purr-ple', 'purple'],
+    clueImage: 'images/clue-images/purple-paint.png'
   },
   {
     id: 326,
     question: "What color can you eat?",
-    answer: ['orange', 'plum', 'peach', 'apricot', 'almond', 'asparagus', 'pink sherbert', 'oatmeal', 'chestnut', 'cool mint', 'eggplant', 'lavender', 'cotton candy', 'macaroni and cheese', 'melon', 'salmon', 'maize', 'granny smith apple', 'mulberry', 'wild strawberry']
+    answer: ['orange', 'plum', 'peach', 'apricot', 'almond', 'asparagus', 'pink sherbert', 'oatmeal', 'chestnut', 'cool mint', 'eggplant', 'lavender', 'cotton candy', 'macaroni and cheese', 'melon', 'salmon', 'maize', 'granny smith apple', 'mulberry', 'wild strawberry'],
+    clueImage: 'images/clue-images/oranges.png'
   },
   {
     id: 327,
@@ -1741,7 +1762,8 @@ const riddles = [
     id: 331,
     question: "I shower without rain, and make a mess without being dirty. What am I?",
     answer: ['confetti'],
-    categories: ['birthday']
+    categories: ['birthday'],
+    clueImage: 'images/clue-images/party-popper.png'
   },
   {
     id: 332,
@@ -1767,7 +1789,8 @@ const riddles = [
       id: 335,
       question: "What can you break at a party without touching it?",
       answer: ['the ice', 'ice'],
-      categories: ['birthday']
+      categories: ['birthday'],
+      clueImage: 'images/clue-images/ice.png'
   },
   {
       id: 336,
@@ -1809,16 +1832,18 @@ const riddles = [
   {
       id: 341,
       question: "What can you break and not get in trouble?",
-      answer: ['piñata', 'pinata'],
+      answer: ['piñata', 'pinata', 'the ice', 'ice'],
       article: 'a',
-      categories: ['birthday']
+      categories: ['birthday'],
+      clueImage: 'images/clue-images/pinata.png'
   },
   {
       id: 342,
       question: "I have a point but I'm not a pencil, I sit on your head but I'm not a crown, and at a party, I can make you look like a clown. What am I?",
       answer: ['party hat', 'hat'],
       article: 'a',
-      categories: ['birthday']
+      categories: ['birthday'],
+      clueImage: 'images/clue-images/party-hat.png'
   },
   {
       id: 343,
