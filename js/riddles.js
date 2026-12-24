@@ -611,7 +611,8 @@ const riddles = [
   {
     id: 115,
     question: "What's the worst vegetable to have on a ship?",
-    answer: ['leek']
+    answer: ['leek'],
+    clueImage: 'images/clue-images/leeks.png'
   },
   {
       id: 116,
@@ -767,12 +768,14 @@ const riddles = [
     {
       id: 146,
       question: "What has hundreds of ears but can't hear a thing?",
-      answer: ['cornfield']
+      answer: ['cornfield'],
+      clueImage: 'images/clue-images/corn.png'
     },
     {
       id: 147,
       question: "What has ears but cannot hear?",
-      answer: ["corn"]
+      answer: ["corn"],
+      clueImage: 'images/clue-images/corn.png'
     },
     {
         id: 148,
@@ -891,7 +894,8 @@ const riddles = [
   {
       id: 170,
       question: "What has a foot on each side and one in the middle?",
-      answer: ['yardstick']
+      answer: ['yardstick'],
+      clueImage: 'images/clue-images/yardstick.png'
   },
   {
     id: 171,
@@ -901,12 +905,14 @@ const riddles = [
   {
     id: 172,
     question: "What doesn't have flesh, feathers, scales, or bone, but have fingers & thumbs of their own?",
-    answer: ['glove', 'gloves']
+    answer: ['glove', 'gloves'],
+    clueImage: 'images/clue-images/gloves.png'
   },
   {
     id: 173,
     question: "What do you fill with empty hands?",
-    answer: ['glove', 'gloves']
+    answer: ['glove', 'gloves'],
+    clueImage: 'images/clue-images/gloves.png'
   },
   {
       id: 174,
@@ -1019,7 +1025,8 @@ const riddles = [
   {
       id: 194,
       question: "What has three feet but can't walk?",
-      answer: ['yardstick']
+      answer: ['yardstick'],
+      clueImage: 'images/clue-images/yardstick.png'
   },
   {
       id: 195,
