@@ -264,17 +264,20 @@ const riddles = [
   {
       id: 48,
       question: "What has an end but no beginning, a home but no family, and a space without a room?",
-      answer: ['keyboard']
+      answer: ['keyboard'],
+      clueImage: 'images/clue-images/keyboard.png'
   },
   {
       id: 49,
       question: "What doesn't bark or bite but still won't let you in a house?",
-      answer: ['lock']
+      answer: ['lock'],
+      clueImage: 'images/clue-images/lock.png'
   },
   {
       id: 50,
       question: "There are several different kinds, but the one you pick doesn't do its job. What is it?",
-      answer: ['lock']
+      answer: ['lock'],
+      clueImage: 'images/clue-images/lock.png'
   },
   {
       id: 51,
@@ -294,12 +297,14 @@ const riddles = [
   {
       id: 54,
       question: "What has a body with many heads, tails that don't wag, and can be saved for a special occasion?",
-      answer: ['piggy bank', 'piggybank', 'piggy banks', 'piggybanks']
+      answer: ['piggy bank', 'piggybank', 'piggy banks', 'piggybanks'],
+      clueImage: 'images/clue-images/piggy-bank.png'
   },
   {
       id: 55,
       question: "What has hands but can't clap?",
-      answer: ['clock']
+      answer: ['clock'],
+      clueImage: 'images/clue-images/clock.png'
   },
     {
       id: 56,
@@ -423,8 +428,9 @@ const riddles = [
   },
   {
     id: 79,
-    question: "What has rings made or rock and ice that can't be worn?",
-    answer: [ 'saturn']
+    question: "What has rings made o rock and ice that can't be worn?",
+    answer: [ 'saturn'],
+    clueImage: 'images/clue-images/saturn.png'
   },
   {
     id: 80,
